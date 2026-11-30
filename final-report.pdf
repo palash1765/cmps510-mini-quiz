@@ -1,80 +1,503 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 4 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 14 0 R 15 0 R ]
 >>
 endobj
 4 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
->>
+[ 12 0 R 13 0 R ]
 endobj
 5 0 obj
 <<
-/Contents 9 0 R /MediaBox [ 0 0 612 792 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/F1 6 0 R
+/F1-0 10 0 R
+/F2 7 0 R
+/F2-0 11 0 R
+/F3 8 0 R
 >>
 endobj
 6 0 obj
 <<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Author (CMPS 510 Mini Quiz) /CreationDate (D:20261125133301-05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261125133301-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (Mini Quiz | CMPS 510 Final Project Report) /Trapped /False
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Count 1 /Kids [ 5 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2604
+/Author (CMPS 510 Mini Quiz)
+/CreationDate (D\07220261125133301\05505\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261125133301\05505\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Mini Quiz \174 CMPS 510 Final Project Report)
+/Trapped /False
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Length 7019
 >>
 stream
-Gau0EgN)%.&q/A5i$DBpPf"%4_98T$Pt\#dB.Fec532sF+GjT71aEgToC[/C!(#=A/*gJ8\]SfQ5^28\5m,s*/B/40^WVA:T@`H&43k?DlRh-gPd'gFf\?'+YOL$0<imC2@R*s"ef2&G\b]gT]p^3ZR2"#$GEKsFOXV&;Tot!r,0LX6Fhe7nFsU?Oc=Um09!W^7k-kknRDQ#VlpG-fATarr^i[1sDn<A6LN-_XQ@820j%7.F\*^>5NPW]l:Mftk>JDG]5N:jWDe[&$Dqt0,',;<DrphU7ZL<06S8X!NMhb!.Dnf:h`BG?D5L5e@ib-)h";mqg+g\'&<NWFWU$mFhjTr4(>sFpgb'B49CPag_KZQ'KGf.%3EM$=TG1B[P5E*XBBn<s0IiPN[Nh,f*)`p%Q[5'+1G/o%cpbP@;B;<0s(d7TCf1NC(hWVS-h3<4qR];lYE`I9i9b6nq3&d^h^&J#"%Al8A(IPTGD>Y>Y[A.FnCddV+e!_<`rRuFmg2(qeot&tqdr!u"X>pbj$3,St4cFg@G0PHRhWf.-qX+WKRpM^@!u<Vd*f4X8b'd?V#-0Su=EU`IW*-)iZg7I7G3HN+-jZp""[qJBEs!%((Cs*KQ&S;mU4JT9XjJ@))9s-87?h,="m`ifjLWfJHFBf-6`oehgNH&Al&fF[22DMIhH'S/1(RgLQ$3=_k9I_)FuVbq`GsNt,GYkjo*q-m9aW-3o"+GQm[Mt6L'D*n[Cs%qb-(2I7sGt0::Ku%14;-4SKJhfSK6&qfWFRoV6SY5PB4`[jsXS@9k46F5Qsuim#>_mZ\P]hj<na0@/:KWl('h-J>C8Y)iH'Mn;\oCUbE3ef2pjl+;.GSoENBA/A)"aO1Q)F$(ocbL<8%P^fT1&ila4(lUb$@A47c8\K8;S(1/+6=#Z@9Hrddimu^E"OV/"TDn4VW%Ne@"+q^%^!^#eW)i$tE@)1e6r81&@MS9&snMCmCZZGMpOJ&^eqBZ]*TuC'R<FN5Is!!,0YQ5aoG=[,joOM1^j)M9=&PUu&(WRfC>`uU[:LfR7H7k(HD04Yf5QM0,R=a\jM#C^0S,;7Z\:WLr;e;clCAIFl2:XCJc,G6rEFb.!X5mu&7/")f"hP&>c`lgsd]$afZc@?+7YY#6P^/=;IX*o_Fo=oq%7^9^oBAbaoEM4&MsK8MfL,Fg'S>@U3)q2Jij26G(RbYm.?Q<t_^TpjUIuTkQceOlU1D!?]@5dW'M_S+,c$Vm3=.][Nj>#g.;)Li_\/eKU,`&BbGnhsM2Ni(2pI3b\V@10B_0PT@0p=X/gjfME`Q4Ada'$rN?i+ifuhR*?7K#BXB-m3"SB7FA=f;b3m1MYRAuhA4I@I!f7M?1C;9W@A`-eZ0sddAA__b=I%!GC22Y(:bK%r+[T<Z_VCW:.K(6YKl+IWCMOdQQ=f;s:=2T8(Hb!I2VJkE2h_IS`<HqPA&a'=u(U&'/$LFd]m8k^6TK:=rM;Y9dM?WpCR8E/R_<6(ZU+_+'6S9/%(BfQ7hT7B2<qapbZ3t'-D'NihqWRMnK.hMULd05Kq+gVlb=/(SP<B;OfoD]@pWKdk(C<orZbV24G>(]nl%O@i61_@I4F+_pq&/(Oq]>98IWYr<8APB=Os"8`$+\t[,1;"VPPm*[g%3#$INqXph$tgGSd.$loh+e&_#qgBq+c)kXR(5jAEQIMD*=E@E>]gZ`?J//nDKMX)jF95F,Oek67f@&q+)l)rdY1D1OYIJ=YRU:b_#lV.'O*P/5SW%U/os!"Y,Mp9Pe8V+Y.mT38$_TbdR&LH9DY!+G2UF/5H@*cZc[-RYp816-Xk3foDuHpWKdk0(tI/q,I,J2(l>Gc!kTf(F"ITVHqS/3Me6%c%O:^b,P^MR@bG>73m^,J1ZYTZGVkS-">*%*'qk-R-;OhGc5lNjt-QF=TY4:TU\`qh`oApn^?Z!`UUl:-c;F(_,;'%6Tj^VZWK=&&PjDg'1Cg0"n7UF*q>2t.P@(uO#:g92fpXa'Gart=?smR@Frh8q*87q0gF\J&]]s;i3E+tYRoHETE]\<4;Ml/>rNUDdrsamLZk5r02iDLas%Q:].:(AOLX4I=l\6mkH='dY3BCiYkP8:Gn'Z2G$CG1k[D%DicXHU\K[:7@uKIm^LkpjSM49mDQGJF:9p^3W&LkCL,m+G:t((^:#EML)QI-]_CPFcYqK0mr8PmqXO3t_bd)F-Yn*_h3gWYJf(H)j*=LH"mjOfCe3Q_:_$$_1_Tn3L7-p*t(enql\t]1,CVE\"DmR81f,?_T2t8_RDWg4W5[ME,N6;c1`;2kRarVk2?OeRB\T;:cbJjU6\VlhOPPU_/L@oOrBk84i<(Us.i#YurgR\C&,69SP0=F>U`N<t^R19gt2B.Ihk4!L@N*J`b'_/4kp!(tpKdt5ff5nS\pU?^]2n"*F(r'^!I60Bj1$!1e*Q1!6?%7VU_6Z)t^2)"Q+Lu`G_sXKU8H4%9O2JkFiB)sOI-/H/7?fpFnU<@X5k-RM_]C\KD/d_8D"JaJq20@E@/hH;'u)9\V`b\S7`4Hdf2HV^fT&rppP(EV[1HHhdJl>?p6s\<g,G(i0%6pOJNS&d)Db9-kPp/s%L65:"WDKbr;~>endstream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+1 1 1 rg
+n 0 0 612 792 re f*
+q
+1 0 0 1 48 732 cm
+q
+.286275 .32549 .278431 rg
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 13 TL (CMPS 510 / Principles and Concepts of Software Engineering) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 691 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 4 Tm /F2 32 Tf 36 TL (Mini Quiz) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 670 cm
+q
+.286275 .32549 .278431 rg
+BT 1 0 0 1 0 4 Tm /F1 13 Tf 17 TL (Final project report) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 611.8 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 34.8 Tm /F1 11.4 Tf 15.4 TL (Mini Quiz gives students a quick way to review course concepts or take a trivia break. Academic) Tj T* (covers software delivery, secure design and maintenance. General Knowledge ranges from music to) Tj T* (astronomy. Each round draws five multiple-choice questions from a category pool of 15.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 580.8 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F3 15.5 Tf 19 TL (Main features) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 529.6 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 34.8 Tm /F1 11.4 Tf 15.4 TL (The browser displays one question at a time. The first choice locks in the answer and shows an) Tj T* (explanation. Color and symbols identify the correct choice and any incorrect pick. A progress bar) Tj T* (tracks answered questions, and the results screen shows points and a percentage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 498.6 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F3 15.5 Tf 19 TL (Five user stories) Tj T* ET
+Q
+Q
+.25098 .345098 .254902 rg
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 48 482.6 Tm (1.) Tj T* ET
+q
+1 0 0 1 66 479.2 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (As a student, I want to pick a category so I can decide what to practice.) Tj T* ET
+Q
+Q
+.25098 .345098 .254902 rg
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 48 465.2 Tm (2.) Tj T* ET
+q
+1 0 0 1 66 461.8 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (As a player, I want to see which question I\222m on so I know how far I have to go.) Tj T* ET
+Q
+Q
+.25098 .345098 .254902 rg
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 48 447.8 Tm (3.) Tj T* ET
+q
+1 0 0 1 66 444.4 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (As a learner, I want an explanation after each answer so I can understand what I missed.) Tj T* ET
+Q
+Q
+.25098 .345098 .254902 rg
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 48 430.4 Tm (4.) Tj T* ET
+q
+1 0 0 1 66 427 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (As a player, I want a score out of five and a percentage so I can see how I did.) Tj T* ET
+Q
+Q
+.25098 .345098 .254902 rg
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 48 413 Tm (5.) Tj T* ET
+q
+1 0 0 1 66 409.6 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (As a returning player, I want to retry or switch categories so I can practice again.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 380.6 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F3 15.5 Tf 19 TL (User flow) Tj T* ET
+Q
+Q
+.917647 .941176 .894118 rg
+.701961 .74902 .67451 RG
+n
+53 328.6 m
+153 328.6 l
+155.764 328.6 158 330.836 158 333.6 c
+158 353.6 l
+158 356.364 155.764 358.6 153 358.6 c
+53 358.6 l
+50.236 358.6 48 356.364 48 353.6 c
+48 333.6 l
+48 330.836 50.236 328.6 53 328.6 c
+h
+B*
+BT /F3 10.5 Tf 12.6 TL ET
+.12549 .145098 .117647 rg
+BT 1 0 0 1 64.192 340 Tm (Select category) Tj T* ET
+.25098 .345098 .254902 RG
+.25098 .345098 .254902 rg
+.95 w
+n 158 343.6 m 180 343.6 l
+S
+n 180 343.6 m 175.565 345.9089 l 175.565 341.2911 l h
+f*
+.956863 .960784 .937255 rg
+.701961 .74902 .67451 RG
+n
+187 328.6 m
+287 328.6 l
+289.764 328.6 292 330.836 292 333.6 c
+292 353.6 l
+292 356.364 289.764 358.6 287 358.6 c
+187 358.6 l
+184.236 358.6 182 356.364 182 353.6 c
+182 333.6 l
+182 330.836 184.236 328.6 187 328.6 c
+h
+B*
+BT /F3 10.5 Tf 12.6 TL ET
+.12549 .145098 .117647 rg
+BT 1 0 0 1 194.7007 340 Tm (Answer question) Tj T* ET
+.25098 .345098 .254902 RG
+.25098 .345098 .254902 rg
+.95 w
+n 292 343.6 m 314 343.6 l
+S
+n 314 343.6 m 309.565 345.9089 l 309.565 341.2911 l h
+f*
+.956863 .960784 .937255 rg
+.701961 .74902 .67451 RG
+n
+321 328.6 m
+421 328.6 l
+423.764 328.6 426 330.836 426 333.6 c
+426 353.6 l
+426 356.364 423.764 358.6 421 358.6 c
+321 358.6 l
+318.236 358.6 316 356.364 316 353.6 c
+316 333.6 l
+316 330.836 318.236 328.6 321 328.6 c
+h
+B*
+BT /F3 10.5 Tf 12.6 TL ET
+.12549 .145098 .117647 rg
+BT 1 0 0 1 333.9455 340 Tm (Read feedback) Tj T* ET
+.25098 .345098 .254902 RG
+.25098 .345098 .254902 rg
+.95 w
+n 426 343.6 m 448 343.6 l
+S
+n 448 343.6 m 443.565 345.9089 l 443.565 341.2911 l h
+f*
+.917647 .941176 .894118 rg
+.701961 .74902 .67451 RG
+n
+455 328.6 m
+555 328.6 l
+557.764 328.6 560 330.836 560 333.6 c
+560 353.6 l
+560 356.364 557.764 358.6 555 358.6 c
+455 358.6 l
+452.236 358.6 450 356.364 450 353.6 c
+450 333.6 l
+450 330.836 452.236 328.6 455 328.6 c
+h
+B*
+BT /F3 10.5 Tf 12.6 TL ET
+.12549 .145098 .117647 rg
+BT 1 0 0 1 465.3152 340 Tm (View final score) Tj T* ET
+.25098 .345098 .254902 RG
+.25098 .345098 .254902 rg
+.95 w
+n 371 358.6 m 371 369.6 l 237 369.6 l 237 359.6 l
+S
+n 237 359.6 m 239.3089 364.035 l 234.6911 364.035 l h
+f*
+.286275 .32549 .278431 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 274.9585 372.6 Tm (Next question) Tj T* ET
+.25098 .345098 .254902 RG
+.25098 .345098 .254902 rg
+.95 w
+n 500 328.6 m 500 311.6 l 237 311.6 l 237 327.6 l
+S
+n 237 327.6 m 234.6911 323.165 l 239.3089 323.165 l h
+f*
+.286275 .32549 .278431 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 348.1748 314.6 Tm (Try Again) Tj T* ET
+.25098 .345098 .254902 RG
+.25098 .345098 .254902 rg
+.95 w
+n 512 328.6 m 512 292.6 l 103 292.6 l 103 327.6 l
+S
+n 103 327.6 m 100.6911 323.165 l 105.3089 323.165 l h
+f*
+.286275 .32549 .278431 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 252.5853 295.6 Tm (Choose Another Category) Tj T* ET
+q
+1 0 0 1 48 262.6 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F3 15.5 Tf 19 TL (Testing and results) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 211.4 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 34.8 Tm /F1 11.4 Tf 15.4 TL (In one shuffled Academic round, correct answers on questions 1, 3 and 4 earned one point each.) Tj T* (Questions 2 and 5 earned zero. The expected 3/5 \(60%\) matched the result. Perfect and all-incorrect) Tj T* (rounds also matched the expected 100% and 0%. Repeated clicks never added points.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 160.2 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 34.8 Tm /F1 11.4 Tf 15.4 TL -0.025537 Tw (Three rounds per category covered all 15 questions once, including after a refresh. Try Again reset the) Tj T* 0 Tw (score and drew fresh questions. Category switching, a 320-pixel layout, and keyboard play with Tab) Tj T* (and Enter all worked in Chrome.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 129.2 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F3 15.5 Tf 19 TL (Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 93.4 cm
+q
+.12549 .145098 .117647 rg
+BT 1 0 0 1 0 19.4 Tm /F1 11.4 Tf 15.4 TL (Keeping each round to five questions makes it easy to try again. The explanation stays on screen until) Tj T* (the player moves on, so a missed answer becomes something to review.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+13 0 obj
+<<
+/Length 718
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.12549 0.145098 0.117647 rg
+BT
+/F2-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 48 65 Tm
+(Live app) Tj
+T*
+ET
+0.192157 0.368627 0.313725 rg
+0.192157 0.368627 0.313725 RG
+BT
+/F1-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 114 65 Tm
+(https\072\057\057palash1765\056github\056io\057cmps510\055mini\055quiz\057) Tj
+T*
+ET
+0.45 w
+n
+114 63.5 m
+336.348 63.5 l
+S
+0.12549 0.145098 0.117647 rg
+BT
+/F2-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 48 47 Tm
+(Repository) Tj
+T*
+ET
+0.192157 0.368627 0.313725 rg
+0.192157 0.368627 0.313725 RG
+BT
+/F1-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 114 47 Tm
+(https\072\057\057github\056com\057palash1765\057cmps510\055mini\055quiz) Tj
+T*
+ET
+0.45 w
+n
+114 45.5 m
+345.0945 45.5 l
+S
+Q
+
+endstream
+endobj
+14 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 114 62 336.348 75 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057palash1765\056github\056io\057cmps510\055mini\055quiz\057)
+>>
+/P 3 0 R
+>>
+endobj
+15 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 114 44 345.0945 57 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057palash1765\057cmps510\055mini\055quiz)
+>>
+/P 3 0 R
+>>
 endobj
 xref
-0 10
+0 16
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000327 00000 n 
-0000000439 00000 n 
-0000000632 00000 n 
-0000000700 00000 n 
-0000001003 00000 n 
-0000001062 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000357 00000 n 
+0000000390 00000 n 
+0000000467 00000 n 
+0000000574 00000 n 
+0000000682 00000 n 
+0000000794 00000 n 
+0000001128 00000 n 
+0000001236 00000 n 
+0000001349 00000 n 
+0000008421 00000 n 
+0000009191 00000 n 
+0000009409 00000 n 
 trailer
 <<
-/ID 
-[<13165eb79f80d1d5d734ad46649dc701><13165eb79f80d1d5d734ad46649dc701>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 7 0 R
-/Root 6 0 R
-/Size 10
+/Size 16
+/Root 1 0 R
+/Info 9 0 R
+/ID [ <13165eb79f80d1d5d734ad46649dc701> <13165eb79f80d1d5d734ad46649dc701> ]
 >>
 startxref
-3757
+9625
 %%EOF
